@@ -1,5 +1,13 @@
 ## Steps:
 
+**0.-** Create k8s infrastructure. You just need have setup LXC to use LVM with enough free space ant then create the infrastructure with:
+```
+$> ansible-playbook k8s-lxc.yml
+```
+The result should be:
+
+![k8s cluster](https://github.com/maximba/k8s_lxc/blob/master/images/shot4.png)
+
 **1.-** Create bastion lxc using bastion.yml:
 ```
 $> ansible-playbook bastion.yml
