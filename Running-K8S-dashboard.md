@@ -19,9 +19,12 @@ $> ansible-playbook bastion.yml
 ```
 $> kubectl proxy &
 $> firefox &
+```
 
 **4.-** Open location at firefox:
-[http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/]
+[http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/](http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/)
+
+
 For authentication use kubeconfig file at ubuntu home directory
 
 
