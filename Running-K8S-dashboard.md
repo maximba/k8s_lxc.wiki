@@ -1,4 +1,4 @@
-Steps:
+## Steps:
 
 **1.-** Create bastion lxc using bastion.yml:
 ```
