@@ -23,8 +23,9 @@ $> firefox &
 
 **4.-** Open location at firefox:
 [http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/](http://localhost:8001/api/v1/namespaces/kube-system/services/https:kubernetes-dashboard:/proxy/)
-
+![Auth Page](https://github.com/maximba/k8s_lxc/blob/master/images/shot1.png)
 
 For authentication use kubeconfig file at ubuntu home directory
+![kubeconfig](https://github.com/maximba/k8s_lxc/blob/master/images/shot2.png)
 
 
