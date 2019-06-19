@@ -28,4 +28,6 @@ $> firefox &
 For authentication use kubeconfig file at ubuntu home directory
 ![kubeconfig](https://github.com/maximba/k8s_lxc/blob/master/images/shot2.png)
 
+**5.-** Dashboard should look as:
+![Dashboard](https://github.com/maximba/k8s_lxc/blob/master/images/shot3.png)
 
